@@ -6,7 +6,7 @@ Product Engineer Intern at [Confido Health](https://www.confido.health/), workin
 
 ### Projects
 
-- **[PatchCage](https://github.com/nihar5hah/patchcage)** tests how AI models' guardrails hold up. In progress. The public code is the sandbox it began as, where independent checks decide whether an AI's security fix works. *Python, Docker*
+- **[PatchCage](https://github.com/nihar5hah/patchcage)** tests how AI models' guardrails hold up on 120 fixed probes, and checks AI-written security fixes in a locked sandbox. It never changes your own code. *Python, TypeScript, Docker*
 - **[T3lood](https://github.com/nihar5hah/t3lood)** is T3 Code's server rewritten in Blood by AI agents I directed, with every answer compared against the original. It starts 4.7x faster and uses 7.4x less memory at rest. Unofficial. *Blood, Node.js, C*
 - **[T3 Swap](https://github.com/nihar5hah/t3swap)** is a community site for T3 Code themes and interfaces, with work by more than 150 authors. Updates publish themselves only after safety checks. [Live](https://t3swap.vercel.app) · *Node.js, GitHub Actions*
 - **[Farside](https://github.com/nihar5hah/farside)** is an iPhone remote for the Aside browser's AI agents. It works on mobile data and a free Apple ID. *Swift, Node.js, Rust*
